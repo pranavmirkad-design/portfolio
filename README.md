@@ -11,6 +11,7 @@ The portfolio website of Pranav Mirkad, product designer. A static site with no 
 | `js/site.js` | Navigation, interactions and the password screen |
 | `js/matter.min.js` | Matter.js, the physics behind the footer letters |
 | `img/` | Images and recordings |
+| `share.jpg` | Preview image shown when the link is shared |
 | `screens.json` | Encrypted screens for the EDMO case study |
 
 ## Run it on your computer
